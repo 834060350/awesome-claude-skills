@@ -164,6 +164,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Brand Guidelines](./brand-guidelines/) - Applies Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards.
 - [Competitive Ads Extractor](./competitive-ads-extractor/) - Extracts and analyzes competitors' ads from ad libraries to understand messaging and creative approaches that resonate.
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
+- [freelance-kit](https://github.com/834060350/freelance-kit) - 自由职业/个人接单三件套：三档报价、范围边界、合同 8 条要点、催款三版话术（中文）。 *By [@834060350](https://github.com/834060350)*
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
 
@@ -175,14 +176,20 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [family-history-research](https://github.com/emaynard/claude-family-history-research-skill) - Provides assistance with planning family history and genealogy research projects.
 - [Meeting Insights Analyzer](./meeting-insights-analyzer/) - Analyzes meeting transcripts to uncover behavioral patterns including conflict avoidance, speaking ratios, filler words, and leadership style.
 - [NotebookLM Integration](https://github.com/PleasePrompto/notebooklm-skill) - Lets Claude Code chat directly with NotebookLM for source-grounded answers based exclusively on uploaded documents. *By [@PleasePrompto](https://github.com/PleasePrompto)*
+- [resume-review](https://github.com/834060350/resume-review) - 简历评审：JD 关键词匹配表、五维打分、带量化的 bullet 改写示例与投递建议（中文）。 *By [@834060350](https://github.com/834060350)*
+- [summary-maker](https://github.com/834060350/summary-maker) - 结构化总结：课堂/会议/访谈/长文 → 3 行要点 + 待办 + 待确认（中文）。 *By [@834060350](https://github.com/834060350)*
+- [teacher-feedback](https://github.com/834060350/teacher-feedback) - 课后反馈/家长沟通：只写行为不写人格，三档掌握度，家长版可直发微信（中文）。 *By [@834060350](https://github.com/834060350)*
+- [text-polish](https://github.com/834060350/text-polish) - 通用中文文本润色与诊断：五维打分 + 逐段批注 + 改写 + 空话替换表。 *By [@834060350](https://github.com/834060350)*
 - [Twitter Algorithm Optimizer](./twitter-algorithm-optimizer/) - Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.
 
 ### Creative & Media
 
 - [anydesign](https://github.com/uxKero/anydesign) - Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder. *By [@uxKero](https://github.com/uxKero)*
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
+- [design-critique](https://github.com/834060350/design-critique) - 设计立体评价：六层 × 三视角 × 学科权重，覆盖平面/环境/建筑/服装/数媒/产品（中文）。 *By [@834060350](https://github.com/834060350)*
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [Image Enhancer](./image-enhancer/) - Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation.
+- [portfolio-review](https://github.com/834060350/portfolio-review) - 设计作品集评审：三秒测试 + 五维打分 + P0/P1/P2 清单 + 重排 + 一句话定位（中文）。 *By [@834060350](https://github.com/834060350)*
 - [Slack GIF Creator](./slack-gif-creator/) - Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives.
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
@@ -192,9 +199,12 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Productivity & Organization
 
+- [book-distill](https://github.com/834060350/book-distill) - 把一本书蒸馏成可安装的 skill：章节地图 → 逐章蒸馏 → 合并 → 写 SKILL → 评测（中文）。 *By [@834060350](https://github.com/834060350)*
+- [collection-db](https://github.com/834060350/collection-db) - 把收藏吃灰变成 SQLite 库：结构化入库、周报、吃灰清单、检索转行动（中文）。 *By [@834060350](https://github.com/834060350)*
 - [File Organizer](./file-organizer/) - Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures.
 - [Invoice Organizer](./invoice-organizer/) - Automatically organizes invoices and receipts for tax preparation by reading files, extracting information, and renaming consistently.
 - [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen/skills/kaizen) - Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology.
+- [lesson-prep](https://github.com/834060350/lesson-prep) - 家教备课：目标、按分钟流程、例题与变式、常见错误、分层作业、板书（中文）。 *By [@834060350](https://github.com/834060350)*
 - [n8n-skills](https://github.com/haunchen/n8n-skills) - Enables AI assistants to directly understand and operate n8n workflows.
 - [Raffle Winner Picker](./raffle-winner-picker/) - Randomly selects winners from lists, spreadsheets, or Google Sheets for giveaways and contests with cryptographically secure randomness.
 - [solo-skills](https://github.com/rockscy/solo-skills) - 7 bilingual (EN+中文) skills for solo founders and indie devs: launch tweets, customer emails, decision frameworks, postmortems. Each skill includes an explicit "When NOT to use" section.
